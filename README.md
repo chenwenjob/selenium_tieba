@@ -1,3 +1,5 @@
+
+
 ## 申明
 ### 此程序仅用于个人学习使用，因用于商业产生的责任与事故与本开发者一概无关。特此说明！
 
@@ -6,6 +8,7 @@
 >1、登录百度账号；
 >
 >2、进入百度贴吧网站 ‘https://tieba.baidu.com/’；
+/’；
 >
 >3、按键F12 进入network 找到 tieba.baidu.com；
 >
@@ -18,7 +21,7 @@
 ### 目录说明
 >1、content.txt 书写需要评论的内容，一条一行。
 >
->2、cookies.txt 书写百度账号cookies，一个账号一行。
+>2、cookies.txt 书写百度账号cookies，一个账号一行，格式为 `账号:::cookie值`。
 >
 >3、tieba_url.txt 书写需要顶贴的网址链接，一个网址一行。
 >
@@ -27,4 +30,3 @@
 >基于 win10
 >
 >参考链接：https://baijiahao.baidu.com/s?id=1710523751627315843&wfr=spider&for=pc
-
